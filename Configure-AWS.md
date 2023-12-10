@@ -1,0 +1,1 @@
+$ aws configure {This command will in configurating AWS account}
